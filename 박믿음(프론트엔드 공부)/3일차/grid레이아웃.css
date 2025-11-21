@@ -1,0 +1,10 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 같은 너비 2열 */
+  gap: 10px;
+}
+
+.box {
+  background: pink;
+  padding: 20px;
+}

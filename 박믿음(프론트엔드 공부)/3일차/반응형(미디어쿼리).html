@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>반응형(미디어쿼리)</title>
+  </head>
+  <body>
+    <h1>반응형 웹</h1>
+    <p>기기 화면 크기에 맞춰 디자인이 자동 조절되는 웹</p>
+    <h1>미디어쿼리</h1>
+    <p>조건을 만족할 때만 CSS를 적용하는 것</p>
+    <h2>기본 문법</h2>
+    <p>@media (max-width: 값)</p>
+    <p>주로 화면 너비 기준으로 스타일을 바꾼다</p>
+    <p>css에서의 예시</p>
+    <p>
+      .container { display: grid; grid-template-columns: repeat(3, 1fr); gap:
+      20px; } /* 태블릿: width 768px 이하 */<br />
+      @media (max-width: 768px) { .container { grid-template-columns: repeat(2,
+      1fr); } } /* 모바일: width 480px 이하 */ <br />
+      @media (max-width: 480px) { .container { grid-template-columns: repeat(1,
+      1fr); } }
+    </p>
+  </body>
+</html>

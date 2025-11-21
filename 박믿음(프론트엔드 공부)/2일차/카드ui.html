@@ -1,0 +1,70 @@
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>카드 ui</title>
+    <style>
+        
+        #card {
+            display: flex;
+
+        }
+      .box {
+        width: 300px;
+        height: 450px;
+        border: 2px solid #ccc;
+        background-color: pink;
+        display: flex;
+        flex-direction: column;   /* → 아이템들을 위에서 아래로 배치 */
+        justify-content: center;  /* → 세로 기준으로 중앙 */
+        align-items: center;      /* → 가로 기준으로 중앙 */
+      }
+      img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%; /* 둥근 프로필 느낌 */
+        object-fit: cover;
+      }
+      .image {
+        display: flex;
+        justify-content: center;  /* 가로 중앙 */
+        align-items: center;      /* 세로 중앙 */
+        overflow: hidden;
+      }
+
+      .content {
+        margin-top: 20px;
+        text-align: center;    /* 텍스트도 중앙 */
+      }
+    </style>
+  </head>
+  <body>
+    <div id="card">
+    <div class="box">
+      <div class="image">
+        <img src="img/박믿음 증명사진.jpg" alt="증명사진" />
+      </div>
+
+      <div class="content">
+        <p>이름 : 박믿음</p>
+        <p>직업 : IT취준생</p>
+        <p>출생년도 : 97년</p>
+      </div>
+    </div>
+    <div class="box">
+        <img src="img/곰돌찡.jpg" alt="곰돌찡">
+        <div class="content">
+            <p>이름 : 곰돌찡</p>
+            <p>직업 : 곰</p>
+            <p>출생년도 : 24년쯤</p>
+        </div>
+    </div>
+    <div class="box">
+        <img src="img/토끼찡.jpg" alt="토끼찡">
+        <div class="content">
+            <p>이름 : 토끼찡</p>
+            <p>직업 : 토끼</p>
+            <p>출생년도 : 24년쯤</p>
+        </div>
+    </div>
+  </body>
+</html>
